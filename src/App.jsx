@@ -92,6 +92,50 @@ function Player({ item, onClose, t }) {
   );
 }
 
+
+/* مربعات الفيديو الظاهرة داخل التجربة */
+function useXWidgets(ref, deps) {
+  useEffect(() => {
+    if (!ref.current?.querySelector(".twitter-tweet")) return;
+    const load = () => window.twttr?.widgets?.load(ref.current);
+    if (window.twttr?.widgets) { load(); return; }
+    let sc = document.getElementById("x-widgets");
+    if (!sc) {
+      sc = document.createElement("script");
+      sc.id = "x-widgets"; sc.async = true; sc.src = "https://platform.twitter.com/widgets.js";
+      document.body.appendChild(sc);
+    }
+    sc.addEventListener("load", load);
+    return () => sc.removeEventListener("load", load);
+  }, deps);
+}
+
+function MediaGrid({ links, lang }) {
+  const ref = useRef(null);
+  const playable = links.filter((l) => kindOf(l.url) !== "external");
+  useXWidgets(ref, [lang, links]);
+  if (!playable.length) return null;
+  return (
+    <div className={`mgrid n${playable.length}`} ref={ref}>
+      {playable.map((l) => {
+        const k = kindOf(l.url);
+        return (
+          <figure key={l.url} className={`mcard ${k}`}>
+            {k === "video" && <video src={l.url} poster={l.poster} controls playsInline preload="metadata" />}
+            {k === "drive" && <iframe src={`https://drive.google.com/file/d/${driveId(l.url)}/preview`} allow="autoplay; fullscreen" allowFullScreen loading="lazy" title={l.label} />}
+            {k === "x" && (
+              <blockquote className="twitter-tweet" data-theme="dark" data-dnt="true" data-align="center" data-conversation="none">
+                <a href={l.url.replace("x.com", "twitter.com")}>{l.label}</a>
+              </blockquote>
+            )}
+            <figcaption>{l.label}</figcaption>
+          </figure>
+        );
+      })}
+    </div>
+  );
+}
+
 function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
   const ref = useRef(null);
   const [on, setOn] = useState(false);
@@ -120,14 +164,14 @@ function Experience({ e, t, play }) {
         <div><h3>{e.title}</h3><p>{e.tagline}</p></div>
       </div>
       <dl className="meta">{e.meta.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+      <MediaGrid links={e.links} lang={t === UI.ar ? "ar" : "en"} />
       <div className="cols">
         <div>
           <p className="lbl">{t.overview}</p>
           <p className="txt">{e.brief}</p>
-          {e.links.length > 0 && (
-            <div className="vlinks">{e.links.map((l) => kindOf(l.url) === "external"
-              ? <a key={l.url} className="ext" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>
-              : <button key={l.url} onClick={() => play(l)}>{l.label}</button>)}</div>
+          {e.links.some((l) => kindOf(l.url) === "external") && (
+            <div className="vlinks">{e.links.filter((l) => kindOf(l.url) === "external").map((l) =>
+              <a key={l.url} className="ext" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>)}</div>
           )}
           {e.res && (<><p className="lbl">{t.results}</p><div className="res">{e.res.map((r, i) => <span key={i} dangerouslySetInnerHTML={{ __html: r }} />)}</div></>)}
           {e.flow && (
@@ -208,7 +252,7 @@ export default function App() {
         </Reveal>
 
         <Divider id="leadership" s={t.sections.leadership} />
-        {c.leadership.map((e) => <Experience key={e.title} e={e} t={t} play={setPlaying} />)}
+        {c.leadership.map((e) => <Experience key={e.title} e={e} t={t} />)}
 
         <Divider id="stage" s={t.sections.stage} />
         <Reveal className="stage">
@@ -221,10 +265,10 @@ export default function App() {
         </Reveal>
 
         <Divider id="pr" s={t.sections.pr} />
-        {c.pr.map((e) => <Experience key={e.title} e={e} t={t} play={setPlaying} />)}
+        {c.pr.map((e) => <Experience key={e.title} e={e} t={t} />)}
 
         <Divider id="writing" s={t.sections.writing} />
-        {c.writing.map((e) => <Experience key={e.title} e={e} t={t} play={setPlaying} />)}
+        {c.writing.map((e) => <Experience key={e.title} e={e} t={t} />)}
 
         <Divider id="media" s={t.sections.media} />
         <Reveal className="exp">
@@ -238,7 +282,6 @@ export default function App() {
         <Reveal className="certs">{c.certs.map(([a, b, d]) => <div key={a}><b>{a}</b><span>{b}</span><p>{d}</p></div>)}</Reveal>
       </main>
 
-      {playing && <Player item={playing} t={t} onClose={() => setPlaying(null)} />}
       <footer className="end" id="contact">
         <h2>{c.closing[0]}</h2>
         <p>{c.closing[1]}</p>

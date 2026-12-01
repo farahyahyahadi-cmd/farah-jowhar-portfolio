@@ -163,3 +163,14 @@ h1,h2,h3,h4,p{margin:0}
 .pbox video,.pbox iframe{width:min(100%,1200px);max-height:100%;aspect-ratio:16/9;border:0;background:#000}
 .pbox.x{align-items:start}
 .pbox .twitter-tweet{margin:0 auto!important}
+
+/* inline media */
+.mgrid{display:grid;gap:18px;margin:0 0 30px;align-items:start}
+.mgrid.n2,.mgrid.n3{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mgrid.n3 .mcard:first-child{grid-column:1/-1}
+.mcard{margin:0;background:var(--bg2);border:1px solid var(--rule)}
+.mcard video,.mcard iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
+.mcard.x{padding:8px 8px 0;min-height:200px}
+.mcard .twitter-tweet{margin:0 auto!important}
+.mcard figcaption{padding:10px 14px;font-size:14.5px;color:var(--mute);border-top:1px solid var(--rule)}
+@media(max-width:760px){.mgrid.n2,.mgrid.n3{grid-template-columns:minmax(0,1fr)}}
