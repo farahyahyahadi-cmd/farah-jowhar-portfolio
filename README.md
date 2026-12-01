@@ -20,4 +20,5 @@ npm run build   # بناء الموقع في مجلد dist
 ```
 
 ## النشر
-الموقع المبني موجود في فرع `gh-pages`، ويُعرض عبر GitHub Pages.
+الموقع المبني موجود في فرع `gh-pages`، ويُعرض عبر GitHub Pages:
+https://farahyahyahadi-cmd.github.io/farah-jowhar-portfolio/
