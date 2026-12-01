@@ -43,8 +43,9 @@ const UI = {
 
 
 /* نوع الرابط: فيديو مباشر، ملف درايف، تغريدة إكس، أو مجلد يفتح خارج الموقع */
-const kindOf = (url) =>
-  url.endsWith(".mp4") ? "video"
+const kindOf = (url, grid) =>
+  grid ? "folder"
+  : url.endsWith(".mp4") ? "video"
   : /drive\.google\.com\/file\/d\//.test(url) ? "drive"
   : /(x|twitter)\.com\/[^/]+\/status\//.test(url) ? "x"
   : "external";
@@ -112,23 +113,25 @@ function useXWidgets(ref, deps) {
 
 function MediaGrid({ links, lang }) {
   const ref = useRef(null);
-  const playable = links.filter((l) => kindOf(l.url) !== "external");
+  const playable = links.filter((l) => kindOf(l.url, l.grid) !== "external");
   useXWidgets(ref, [lang, links]);
   if (!playable.length) return null;
   return (
     <div className={`mgrid n${playable.length}`} ref={ref}>
       {playable.map((l) => {
-        const k = kindOf(l.url);
+        const k = kindOf(l.url, l.grid);
+        const fid = (l.url.match(/folders\/([\w-]+)/) || [])[1];
         return (
           <figure key={l.url} className={`mcard ${k}`}>
             {k === "video" && <video src={l.url} poster={l.poster} controls playsInline preload="metadata" />}
             {k === "drive" && <iframe src={`https://drive.google.com/file/d/${driveId(l.url)}/preview`} allow="autoplay; fullscreen" allowFullScreen loading="lazy" title={l.label} />}
+            {k === "folder" && <iframe className="fgrid" src={`https://drive.google.com/embeddedfolderview?id=${fid}#grid`} loading="lazy" title={l.label} />}
             {k === "x" && (
               <blockquote className="twitter-tweet" data-theme="dark" data-dnt="true" data-align="center" data-conversation="none">
                 <a href={l.url.replace("x.com", "twitter.com")}>{l.label}</a>
               </blockquote>
             )}
-            <figcaption>{l.label}</figcaption>
+            <figcaption>{l.label}{k === "folder" && <a href={l.url} target="_blank" rel="noopener noreferrer"> ↗</a>}</figcaption>
           </figure>
         );
       })}
@@ -169,8 +172,8 @@ function Experience({ e, t, play }) {
         <div>
           <p className="lbl">{t.overview}</p>
           <p className="txt">{e.brief}</p>
-          {e.links.some((l) => kindOf(l.url) === "external") && (
-            <div className="vlinks">{e.links.filter((l) => kindOf(l.url) === "external").map((l) =>
+          {e.links.some((l) => kindOf(l.url, l.grid) === "external") && (
+            <div className="vlinks">{e.links.filter((l) => kindOf(l.url, l.grid) === "external").map((l) =>
               <a key={l.url} className="ext" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>)}</div>
           )}
           {e.res && (<><p className="lbl">{t.results}</p><div className="res">{e.res.map((r, i) => <span key={i} dangerouslySetInnerHTML={{ __html: r }} />)}</div></>)}
