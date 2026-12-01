@@ -116,7 +116,8 @@
     "links": [
      {
       "label": "فيديو من الحفل الإرشادي",
-      "url": "https://drive.google.com/file/d/1duEHhiKz7_0fRG8At4QVLOSanEnGvA3P/view"
+      "url": "videos/orientation-farah.mp4",
+      "poster": "videos/orientation-farah.jpg"
      }
     ]
    },
@@ -675,7 +676,8 @@
     "links": [
      {
       "label": "Video from the orientation ceremony",
-      "url": "https://drive.google.com/file/d/1duEHhiKz7_0fRG8At4QVLOSanEnGvA3P/view"
+      "url": "videos/orientation-farah.mp4",
+      "poster": "videos/orientation-farah.jpg"
      }
     ]
    },
