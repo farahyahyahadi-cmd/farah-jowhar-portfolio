@@ -45,6 +45,7 @@ const UI = {
 /* نوع الرابط: فيديو مباشر، ملف درايف، تغريدة إكس، أو مجلد يفتح خارج الموقع */
 const kindOf = (url, grid) =>
   grid ? "folder"
+  : /\.(jpe?g|png|webp)$/.test(url) ? "image"
   : url.endsWith(".mp4") ? "video"
   : /drive\.google\.com\/file\/d\//.test(url) ? "drive"
   : /(x|twitter)\.com\/[^/]+\/status\//.test(url) ? "x"
@@ -113,16 +114,24 @@ function useXWidgets(ref, deps) {
 
 function MediaGrid({ links, lang }) {
   const ref = useRef(null);
+  const [zoom, setZoom] = useState(null);
+  useEffect(() => {
+    if (!zoom) return;
+    const k = (e) => e.key === "Escape" && setZoom(null);
+    addEventListener("keydown", k);
+    return () => removeEventListener("keydown", k);
+  }, [zoom]);
   const playable = links.filter((l) => kindOf(l.url, l.grid) !== "external");
   useXWidgets(ref, [lang, links]);
   if (!playable.length) return null;
   return (
-    <div className={`mgrid n${playable.length}`} ref={ref}>
+    <div className={`mgrid n${playable.length} ${playable.every((l) => kindOf(l.url, l.grid) === "image") ? "imgs" : ""}`} ref={ref}>
       {playable.map((l) => {
         const k = kindOf(l.url, l.grid);
         const fid = (l.url.match(/folders\/([\w-]+)/) || [])[1];
         return (
           <figure key={l.url} className={`mcard ${k}`}>
+            {k === "image" && <button className="imgbtn" onClick={() => setZoom(l)} aria-label={l.label}><img src={l.url} alt={l.label} loading="lazy" /></button>}
             {k === "video" && <video src={l.url} poster={l.poster} controls playsInline preload="metadata" />}
             {k === "drive" && <iframe src={`https://drive.google.com/file/d/${driveId(l.url)}/preview`} allow="autoplay; fullscreen" allowFullScreen loading="lazy" title={l.label} />}
             {k === "folder" && <iframe className="fgrid" src={`https://drive.google.com/embeddedfolderview?id=${fid}#grid`} loading="lazy" title={l.label} />}
@@ -135,6 +144,12 @@ function MediaGrid({ links, lang }) {
           </figure>
         );
       })}
+      {zoom && (
+        <div className="player" role="dialog" aria-modal="true" aria-label={zoom.label} onClick={() => setZoom(null)}>
+          <div className="pbar"><b>{zoom.label}</b><div><button className="btn" onClick={() => setZoom(null)} autoFocus>✕</button></div></div>
+          <div className="pbox"><img src={zoom.url} alt={zoom.label} className="zimg" /></div>
+        </div>
+      )}
     </div>
   );
 }

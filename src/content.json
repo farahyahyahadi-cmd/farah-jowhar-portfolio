@@ -156,8 +156,19 @@
     "quote": "بناء المجتمعات يبدأ بالتواصل، وصناعة العلاقات ذات القيمة، والقدرة على جمع الأشخاص المناسبين حول هدف مشترك.",
     "links": [
      {
-      "label": "صور من مبادرة KITE",
-      "url": "https://drive.google.com/drive/folders/1zKHEbLivRLyK2QPf3_fL05BYAT7ZsGJC"
+      "label": "فريق تنظيم KITE: فرح جوهر، قائدة السفراء والتواصل",
+      "url": "images/kite-team.jpg",
+      "image": true
+     },
+     {
+      "label": "جدول سفراء KITE في كليات الجامعة",
+      "url": "images/kite-ambassadors.jpg",
+      "image": true
+     },
+     {
+      "label": "اجتماع سفراء المبادرة",
+      "url": "images/kite-meeting.jpg",
+      "image": true
      }
     ]
    },
@@ -712,8 +723,19 @@
     "quote": "Building communities starts with communication, meaningful relationships, and bringing the right people together around a shared goal.",
     "links": [
      {
-      "label": "Photos from the KITE Initiative",
-      "url": "https://drive.google.com/drive/folders/1zKHEbLivRLyK2QPf3_fL05BYAT7ZsGJC"
+      "label": "KITE organizing team: Farah Jowhar, Ambassadors & Communications Lead",
+      "url": "images/kite-team.jpg",
+      "image": true
+     },
+     {
+      "label": "KITE ambassadors across the university's colleges",
+      "url": "images/kite-ambassadors.jpg",
+      "image": true
+     },
+     {
+      "label": "Ambassadors meeting",
+      "url": "images/kite-meeting.jpg",
+      "image": true
      }
     ]
    },

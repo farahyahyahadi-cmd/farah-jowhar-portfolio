@@ -178,3 +178,12 @@ h1,h2,h3,h4,p{margin:0}
 .mcard iframe.fgrid{aspect-ratio:auto;height:420px;background:#f3f5f8}
 .mcard.folder figcaption{background:var(--bg2)}
 .mcard figcaption a{color:var(--accent);text-decoration:none}
+.mcard.image{background:#f4f3ef}
+.imgbtn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.imgbtn img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;transition:opacity .2s}
+.imgbtn:hover img{opacity:.9}
+.mcard.image figcaption{background:var(--bg2)}
+.zimg{max-width:min(100%,1400px);max-height:100%;object-fit:contain}
+.mgrid.n3.imgs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mgrid.n3.imgs .mcard:first-child{grid-column:auto}
+@media(max-width:760px){.mgrid.n3.imgs{grid-template-columns:minmax(0,1fr)}}
