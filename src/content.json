@@ -339,13 +339,25 @@
     "title": "مسابقة الخطابة البيئية",
     "where": "دولة الإمارات العربية المتحدة",
     "text": "تمثيل جامعة الملك عبدالعزيز والمملكة العربية السعودية في مسابقة الخطابة البيئية، بمشاركة أكثر من ١٥ متنافسًا من جامعات ودول مختلفة، وتحقيق المركز الأول في موضوع مستحضرات التجميل وصناعة الملابس.",
-    "badge": "المركز الأول"
+    "badge": "المركز الأول",
+    "media": [
+     {
+      "label": "من مسابقة الخطابة البيئية",
+      "url": "https://x.com/farahya8/status/1917973140396797974"
+     }
+    ]
    },
    {
     "title": "مؤتمر الاتصال الرقمي",
     "where": "كلية الاتصال والإعلام · جامعة الملك عبدالعزيز",
     "text": "تقديم مؤتمر الاتصال الرقمي، برعاية صاحب السمو الملكي الأمير سعود بن مشعل بن عبدالعزيز آل سعود، نائب أمير منطقة مكة المكرمة.",
-    "badge": ""
+    "badge": "",
+    "media": [
+     {
+      "label": "من مؤتمر الاتصال الرقمي",
+      "url": "https://x.com/kauedu_sa/status/1995040724229001468"
+     }
+    ]
    },
    {
     "title": "البرنامج الإرشادي للطلبة المستجدين",
@@ -368,7 +380,31 @@
     "title": "الحفل الختامي لروبوكون الهندسي",
     "where": "جامعة الملك عبدالعزيز",
     "text": "تقديم الحفل الختامي لمسابقة روبوكون الهندسية.",
-    "badge": ""
+    "badge": "",
+    "media": [
+     {
+      "label": "فيديو من الحفل الختامي",
+      "url": "videos/robocon-closing.mp4",
+      "poster": "videos/robocon-closing.jpg"
+     }
+    ]
+   },
+   {
+    "title": "ورشة الإلقاء",
+    "where": "مع فريق تطوعي",
+    "text": "تقديم ورشة عن فنون الإلقاء والخطابة والتواصل الفعال، ضمن فريق تطوعي.",
+    "badge": "",
+    "media": [
+     {
+      "label": "فيديو من ورشة الإلقاء",
+      "url": "videos/speaking-workshop.mp4",
+      "poster": "videos/speaking-workshop.jpg"
+     },
+     {
+      "label": "شريحة تعريف المقدّمة في الورشة",
+      "url": "images/speaking-workshop-slide.jpg"
+     }
+    ]
    }
   ],
   "pr": [
@@ -931,13 +967,25 @@
     "title": "Environmental Public Speaking Competition",
     "where": "United Arab Emirates",
     "text": "Represented King Abdulaziz University and the Kingdom of Saudi Arabia among 15+ competitors from different universities and countries, winning first place on the topic of cosmetics and the clothing industry.",
-    "badge": "1st Place"
+    "badge": "1st Place",
+    "media": [
+     {
+      "label": "From the Environmental Public Speaking Competition",
+      "url": "https://x.com/farahya8/status/1917973140396797974"
+     }
+    ]
    },
    {
     "title": "Digital Communication Conference",
     "where": "College of Communication and Media · KAU",
     "text": "Hosted the Digital Communication Conference, held under the patronage of HRH Prince Saud bin Mishaal bin Abdulaziz Al Saud, Deputy Governor of Makkah Region.",
-    "badge": ""
+    "badge": "",
+    "media": [
+     {
+      "label": "From the Digital Communication Conference",
+      "url": "https://x.com/kauedu_sa/status/1995040724229001468"
+     }
+    ]
    },
    {
     "title": "New Students Orientation Program",
@@ -960,7 +1008,31 @@
     "title": "Robocon Engineering Closing Ceremony",
     "where": "King Abdulaziz University",
     "text": "Hosted the closing ceremony of the Robocon engineering competition.",
-    "badge": ""
+    "badge": "",
+    "media": [
+     {
+      "label": "Video from the closing ceremony",
+      "url": "videos/robocon-closing.mp4",
+      "poster": "videos/robocon-closing.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Public Speaking Workshop",
+    "where": "With a volunteer team",
+    "text": "Delivered a workshop on public speaking, oratory and effective communication as part of a volunteer team.",
+    "badge": "",
+    "media": [
+     {
+      "label": "Video from the public speaking workshop",
+      "url": "videos/speaking-workshop.mp4",
+      "poster": "videos/speaking-workshop.jpg"
+     },
+     {
+      "label": "Presenter introduction slide",
+      "url": "images/speaking-workshop-slide.jpg"
+     }
+    ]
    }
   ],
   "pr": [
