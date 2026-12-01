@@ -251,6 +251,11 @@
     "quote": "من التخطيط والترويج إلى التنفيذ والتغطية الإعلامية، إدارة تجربة متكاملة من البداية حتى النهاية.",
     "links": [
      {
+      "label": "شاهد تقديمي للمعسكر",
+      "url": "videos/abaad-farah.mp4",
+      "poster": "videos/abaad-farah.jpg"
+     },
+     {
       "label": "شاهد فيديو المعسكر",
       "url": "https://x.com/abaad_saudi/status/2090447435843645844"
      },
@@ -803,6 +808,11 @@
     "resp_label": null,
     "quote": "From planning and promotion to execution and media coverage: managing an end-to-end experience.",
     "links": [
+     {
+      "label": "Watch me present the camp",
+      "url": "videos/abaad-farah.mp4",
+      "poster": "videos/abaad-farah.jpg"
+     },
      {
       "label": "Watch the camp video",
       "url": "https://x.com/abaad_saudi/status/2090447435843645844"

@@ -19,7 +19,7 @@ const UI = {
     overview: "نبذة عن التجربة", resp: "أبرز المهام", results: "النتائج", stages: "مراحل التجربة",
     areas: "مجالات العمل", mediaFlow: "مراحل العمل الإعلامي",
     contact: { email: "البريد الإلكتروني", whatsapp: "واتساب", links: "جميع الروابط" }, contactTitle: "للتواصل",
-    rights: "© جميع الحقوق محفوظة لفرح جوهر",
+    rights: "© جميع الحقوق محفوظة لفرح جوهر", full: "ملء الشاشة", open: "فتح في صفحة جديدة", close: "إغلاق",
   },
   en: {
     nav: [["leadership", "Leadership"], ["stage", "On Stage"], ["pr", "Connection"], ["writing", "Writing"], ["media", "Media"], ["certs", "Honors"], ["contact", "Contact"]],
@@ -37,9 +37,60 @@ const UI = {
     overview: "Overview", resp: "Key Responsibilities", results: "Results", stages: "Stages",
     areas: "Areas of Work", mediaFlow: "Media Workflow",
     contact: { email: "Email", whatsapp: "WhatsApp", links: "All links" }, contactTitle: "Contact",
-    rights: "© All rights reserved, Farah Jowhar",
+    rights: "© All rights reserved, Farah Jowhar", full: "Full screen", open: "Open in new tab", close: "Close",
   },
 };
+
+
+/* نوع الرابط: فيديو مباشر، ملف درايف، تغريدة إكس، أو مجلد يفتح خارج الموقع */
+const kindOf = (url) =>
+  url.endsWith(".mp4") ? "video"
+  : /drive\.google\.com\/file\/d\//.test(url) ? "drive"
+  : /(x|twitter)\.com\/[^/]+\/status\//.test(url) ? "x"
+  : "external";
+const driveId = (url) => (url.match(/\/d\/([\w-]+)/) || [])[1];
+
+function Player({ item, onClose, t }) {
+  const box = useRef(null);
+  const kind = kindOf(item.url);
+  useEffect(() => {
+    const k = (e) => e.key === "Escape" && onClose();
+    addEventListener("keydown", k);
+    document.body.style.overflow = "hidden";
+    if (kind === "x") {
+      const load = () => window.twttr?.widgets?.load(box.current);
+      if (window.twttr?.widgets) load();
+      else if (!document.getElementById("x-widgets")) {
+        const sc = document.createElement("script");
+        sc.id = "x-widgets"; sc.async = true; sc.src = "https://platform.twitter.com/widgets.js"; sc.onload = load;
+        document.body.appendChild(sc);
+      }
+    }
+    return () => { removeEventListener("keydown", k); document.body.style.overflow = ""; };
+  }, [item]);
+  const full = () => box.current?.querySelector("video,iframe")?.requestFullscreen?.().catch(() => {});
+  return (
+    <div className="player" role="dialog" aria-modal="true" aria-label={item.label} onClick={(e) => e.target === e.currentTarget && onClose()}>
+      <div className="pbar">
+        <b>{item.label}</b>
+        <div>
+          {kind !== "x" && <button className="btn ghost" onClick={full}>{t.full}</button>}
+          <a className="btn ghost" href={item.url} target="_blank" rel="noopener noreferrer">{t.open}</a>
+          <button className="btn" onClick={onClose} autoFocus>{t.close} ✕</button>
+        </div>
+      </div>
+      <div className={`pbox ${kind}`} ref={box}>
+        {kind === "video" && <video src={item.url} poster={item.poster} controls autoPlay playsInline />}
+        {kind === "drive" && <iframe src={`https://drive.google.com/file/d/${driveId(item.url)}/preview`} allow="autoplay; fullscreen" allowFullScreen title={item.label} />}
+        {kind === "x" && (
+          <blockquote className="twitter-tweet" data-theme="dark" data-dnt="true" data-align="center">
+            <a href={item.url.replace("x.com", "twitter.com")}>{item.label}</a>
+          </blockquote>
+        )}
+      </div>
+    </div>
+  );
+}
 
 function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
   const ref = useRef(null);
@@ -60,7 +111,7 @@ const Divider = ({ id, s }) => (
   </Reveal>
 );
 
-function Experience({ e, t }) {
+function Experience({ e, t, play }) {
   const arrow = t === UI.ar ? "←" : "→";
   return (
     <Reveal as="article" className="exp">
@@ -74,7 +125,9 @@ function Experience({ e, t }) {
           <p className="lbl">{t.overview}</p>
           <p className="txt">{e.brief}</p>
           {e.links.length > 0 && (
-            <div className="vlinks">{e.links.map((l) => <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>)}</div>
+            <div className="vlinks">{e.links.map((l) => kindOf(l.url) === "external"
+              ? <a key={l.url} className="ext" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>
+              : <button key={l.url} onClick={() => play(l)}>{l.label}</button>)}</div>
           )}
           {e.res && (<><p className="lbl">{t.results}</p><div className="res">{e.res.map((r, i) => <span key={i} dangerouslySetInnerHTML={{ __html: r }} />)}</div></>)}
           {e.flow && (
@@ -97,6 +150,7 @@ export default function App() {
     try { return localStorage.getItem("lang") || "ar"; } catch { return "ar"; }
   });
   const c = content[lang];
+  const [playing, setPlaying] = useState(null);
   const t = UI[lang];
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -154,7 +208,7 @@ export default function App() {
         </Reveal>
 
         <Divider id="leadership" s={t.sections.leadership} />
-        {c.leadership.map((e) => <Experience key={e.title} e={e} t={t} />)}
+        {c.leadership.map((e) => <Experience key={e.title} e={e} t={t} play={setPlaying} />)}
 
         <Divider id="stage" s={t.sections.stage} />
         <Reveal className="stage">
@@ -167,10 +221,10 @@ export default function App() {
         </Reveal>
 
         <Divider id="pr" s={t.sections.pr} />
-        {c.pr.map((e) => <Experience key={e.title} e={e} t={t} />)}
+        {c.pr.map((e) => <Experience key={e.title} e={e} t={t} play={setPlaying} />)}
 
         <Divider id="writing" s={t.sections.writing} />
-        {c.writing.map((e) => <Experience key={e.title} e={e} t={t} />)}
+        {c.writing.map((e) => <Experience key={e.title} e={e} t={t} play={setPlaying} />)}
 
         <Divider id="media" s={t.sections.media} />
         <Reveal className="exp">
@@ -184,6 +238,7 @@ export default function App() {
         <Reveal className="certs">{c.certs.map(([a, b, d]) => <div key={a}><b>{a}</b><span>{b}</span><p>{d}</p></div>)}</Reveal>
       </main>
 
+      {playing && <Player item={playing} t={t} onClose={() => setPlaying(null)} />}
       <footer className="end" id="contact">
         <h2>{c.closing[0]}</h2>
         <p>{c.closing[1]}</p>

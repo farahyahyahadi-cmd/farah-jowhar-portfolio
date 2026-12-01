@@ -102,9 +102,10 @@ h1,h2,h3,h4,p{margin:0}
 .res span{border-inline-start:2px solid var(--accent);padding-inline-start:10px}
 .res b{color:var(--hd)}
 .vlinks{display:flex;flex-wrap:wrap;gap:8px 24px;margin:-6px 0 20px}
-.vlinks a{color:var(--hd);font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:6px}
-.vlinks a::before{content:"▶";color:var(--accent);margin-inline-end:8px;display:inline-block;text-decoration:none}
-.vlinks a:hover{color:var(--accent)}
+.vlinks a,.vlinks button{background:none;border:0;padding:0;font:inherit;cursor:pointer;min-height:44px;color:var(--hd);font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:6px}
+.vlinks a::before,.vlinks button::before{content:"▶";color:var(--accent);margin-inline-end:8px;display:inline-block;text-decoration:none}
+.vlinks a:hover,.vlinks button:hover{color:var(--accent)}
+.vlinks a.ext::before{content:"↗"}
 .q{margin-top:26px;font-size:19px;font-weight:300;color:var(--hd);border-inline-start:2px solid var(--accent);padding-inline-start:14px}
 
 .stage{border-top:1.5px solid #ffffff70;margin-bottom:40px}
@@ -151,3 +152,14 @@ h1,h2,h3,h4,p{margin:0}
   .meta div{flex:1 1 45%}
 }
 @media(max-width:480px){.btn.ghost:not(.big){display:none}.sgrid,.areas{grid-template-columns:minmax(0,1fr)}.sgrid div:nth-child(even){border-inline-start:0}}
+
+/* in-site player */
+.player{position:fixed;inset:0;z-index:50;background:#02050bf2;display:grid;grid-template-rows:auto minmax(0,1fr);padding:14px max(3vw,14px) 20px;animation:fade .25s ease}
+@keyframes fade{from{opacity:0}}
+.pbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px}
+.pbar b{color:var(--hd);font-size:18px}
+.pbar div{display:flex;gap:8px;flex-wrap:wrap}
+.pbox{display:grid;place-items:center;min-height:0;overflow:auto}
+.pbox video,.pbox iframe{width:min(100%,1200px);max-height:100%;aspect-ratio:16/9;border:0;background:#000}
+.pbox.x{align-items:start}
+.pbox .twitter-tweet{margin:0 auto!important}
