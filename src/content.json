@@ -200,12 +200,13 @@
     "quote": "قيادة الفريق الإبداعي تتطلب وضوح التوجيه، وتنظيم التنفيذ، والاتفاق على رؤية مشتركة للنتيجة النهائية.",
     "links": [
      {
-      "label": "شاهد فيديو التدشين",
-      "url": "https://x.com/wjihub/status/2018705217940766929"
+      "label": "شاهد أعمالي في التدشين",
+      "url": "videos/wadi-jeddah-farah.mp4",
+      "poster": "videos/wadi-jeddah-farah.jpg"
      },
      {
-      "label": "شاهد أعمالي في التدشين",
-      "url": "https://drive.google.com/file/d/13Z7yu2ssacHJa-5UaDBP5VKmoi54gRTk/view"
+      "label": "شاهد فيديو التدشين",
+      "url": "https://x.com/wjihub/status/2018705217940766929"
      }
     ]
    },
@@ -760,12 +761,13 @@
     "quote": "Leading a creative team requires clear direction, organized execution, and a shared vision of the final result.",
     "links": [
      {
-      "label": "Watch the launch video",
-      "url": "https://x.com/wjihub/status/2018705217940766929"
+      "label": "See my work from the launch",
+      "url": "videos/wadi-jeddah-farah.mp4",
+      "poster": "videos/wadi-jeddah-farah.jpg"
      },
      {
-      "label": "See my work from the launch",
-      "url": "https://drive.google.com/file/d/13Z7yu2ssacHJa-5UaDBP5VKmoi54gRTk/view"
+      "label": "Watch the launch video",
+      "url": "https://x.com/wjihub/status/2018705217940766929"
      }
     ]
    },
