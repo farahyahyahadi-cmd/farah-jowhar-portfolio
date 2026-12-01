@@ -187,3 +187,11 @@ h1,h2,h3,h4,p{margin:0}
 .mgrid.n3.imgs{grid-template-columns:repeat(3,minmax(0,1fr))}
 .mgrid.n3.imgs .mcard:first-child{grid-column:auto}
 @media(max-width:760px){.mgrid.n3.imgs{grid-template-columns:minmax(0,1fr)}}
+.st .mgrid{margin:16px 0 6px}
+.mgrid.portrait{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mgrid.portrait .imgbtn img{aspect-ratio:3/4;object-position:center}
+.mgrid.mixed{grid-template-columns:1.4fr 1fr}
+.mgrid.mixed .mcard:first-child{grid-column:auto}
+@media(max-width:760px){.mgrid.portrait{grid-template-columns:repeat(2,minmax(0,1fr))}.mgrid.mixed{grid-template-columns:minmax(0,1fr)}}
+.mgrid{width:100%}
+.mgrid.portrait .mcard:first-child{grid-column:auto}

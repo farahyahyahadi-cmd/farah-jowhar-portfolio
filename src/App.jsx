@@ -125,7 +125,7 @@ function MediaGrid({ links, lang }) {
   useXWidgets(ref, [lang, links]);
   if (!playable.length) return null;
   return (
-    <div className={`mgrid n${playable.length} ${playable.every((l) => kindOf(l.url, l.grid) === "image") ? "imgs" : ""}`} ref={ref}>
+    <div className={`mgrid n${playable.length} ${playable.every((l) => kindOf(l.url, l.grid) === "image") ? (playable.some((l) => l.url.includes("national-day")) ? "portrait" : "imgs") : playable.some((l) => kindOf(l.url) === "image") ? "mixed" : ""}`} ref={ref}>
       {playable.map((l) => {
         const k = kindOf(l.url, l.grid);
         const fid = (l.url.match(/folders\/([\w-]+)/) || [])[1];
@@ -278,6 +278,7 @@ export default function App() {
             <div className="st" key={s.title}>
               <h4>{s.title}{s.badge && <span className="badge">{s.badge}</span>}</h4>
               <p className="where">{s.where}</p><p>{s.text}</p>
+              {s.media && <MediaGrid links={s.media} lang={lang} />}
             </div>
           ))}
         </Reveal>

@@ -319,7 +319,21 @@
     "title": "الحفل الوطني السعودي",
     "where": "جامعة الملك عبدالعزيز · مركز الملك فيصل للمؤتمرات",
     "text": "تقديم الحفل الوطني السعودي في جامعة الملك عبدالعزيز بحضور أكثر من ١٥٠٠ شخص.",
-    "badge": "أكثر من ١٥٠٠ حاضر"
+    "badge": "أكثر من ١٥٠٠ حاضر",
+    "media": [
+     {
+      "label": "على منصة الحفل الوطني",
+      "url": "images/national-day-podium-selfie.jpg"
+     },
+     {
+      "label": "مسرح الحفل الوطني",
+      "url": "images/national-day-stage.jpg"
+     },
+     {
+      "label": "من خلف البوديوم قبل الحفل",
+      "url": "images/national-day-podium.jpg"
+     }
+    ]
    },
    {
     "title": "مسابقة الخطابة البيئية",
@@ -337,7 +351,18 @@
     "title": "البرنامج الإرشادي للطلبة المستجدين",
     "where": "كلية الاتصال والإعلام · جامعة الملك عبدالعزيز",
     "text": "تقديم البرنامج الإرشادي للطلبة المستجدين في كلية الاتصال والإعلام لعامين متتاليين.",
-    "badge": "عامان متتاليان"
+    "badge": "عامان متتاليان",
+    "media": [
+     {
+      "label": "فيديو من البرنامج الإرشادي لمستجدي الكلية",
+      "url": "videos/college-orientation.mp4",
+      "poster": "videos/college-orientation.jpg"
+     },
+     {
+      "label": "حضور البرنامج الإرشادي",
+      "url": "images/college-orientation-audience.jpg"
+     }
+    ]
    },
    {
     "title": "الحفل الختامي لروبوكون الهندسي",
@@ -886,7 +911,21 @@
     "title": "Saudi National Day Ceremony",
     "where": "King Abdulaziz University · King Faisal Conference Center",
     "text": "Hosted the Saudi National Day ceremony at King Abdulaziz University, attended by more than 1,500 people.",
-    "badge": "1,500+ attendees"
+    "badge": "1,500+ attendees",
+    "media": [
+     {
+      "label": "At the National Day podium",
+      "url": "images/national-day-podium-selfie.jpg"
+     },
+     {
+      "label": "The National Day stage",
+      "url": "images/national-day-stage.jpg"
+     },
+     {
+      "label": "The view from the podium",
+      "url": "images/national-day-podium.jpg"
+     }
+    ]
    },
    {
     "title": "Environmental Public Speaking Competition",
@@ -904,7 +943,18 @@
     "title": "New Students Orientation Program",
     "where": "College of Communication and Media · KAU",
     "text": "Hosted the orientation program for new students at the College of Communication and Media for two consecutive years.",
-    "badge": "2 consecutive years"
+    "badge": "2 consecutive years",
+    "media": [
+     {
+      "label": "Video from the college orientation program",
+      "url": "videos/college-orientation.mp4",
+      "poster": "videos/college-orientation.jpg"
+     },
+     {
+      "label": "Orientation program audience",
+      "url": "images/college-orientation-audience.jpg"
+     }
+    ]
    },
    {
     "title": "Robocon Engineering Closing Ceremony",
