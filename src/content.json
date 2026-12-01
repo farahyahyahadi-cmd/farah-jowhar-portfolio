@@ -1,0 +1,1112 @@
+{
+ "ar": {
+  "name": "فرح جوهر",
+  "kicker": "ملف أعمال",
+  "star": "نجمة كلية الاتصال والإعلام بجامعة الملك عبدالعزيز للعام الجامعي ١٤٤٨هـ",
+  "domains": [
+   "الإعلام الرقمي",
+   "قيادة المشاريع والفعاليات",
+   "العلاقات العامة",
+   "الإلقاء وتقديم الحفلات",
+   "كتابة السيناريو والمحتوى",
+   "الإنتاج الإعلامي",
+   "التسويق",
+   "التصوير"
+  ],
+  "edu": {
+   "degree": "بكالوريوس الإعلام الرقمي",
+   "school": "جامعة الملك عبدالعزيز · كلية الاتصال والإعلام",
+   "gpaL": "المعدل التراكمي",
+   "gpa": "٤٫٨٧ من ٥",
+   "gradL": "التخرج المتوقع",
+   "grad": "٢٠٢٧م"
+  },
+  "about": [
+   [
+    "أنا فرح جوهر",
+    "طالبة في تخصص الإعلام الرقمي، ولدي تجارب متنوعة في إدارة المشاريع، والقيادة، والتواصل، وصناعة المحتوى، والإنتاج الإعلامي، والتحدث أمام الجمهور. أستمتع بالعمل في المساحات التي تجمع بين التخطيط الاستراتيجي، والتواصل الفعال، والتفكير الإبداعي، والتنفيذ."
+   ],
+   [
+    "منهجيتي في العمل",
+    "أؤمن بأهمية المسؤولية والالتزام والإبداع والقدرة على تحويل الأفكار إلى نتائج ذات أثر ملموس. وأرى أن القيادة الفعالة تقوم على مهارات قابلة للتطبيق في مختلف المجالات، مثل التواصل والتخطيط وتحمل المسؤولية."
+   ]
+  ],
+  "journey": "جميع التجارب الواردة في هذا الملف خلال رحلتي الجامعية في جامعة الملك عبدالعزيز",
+  "strengths": [
+   [
+    "القيادة وتنسيق فرق العمل",
+    "قيادة الفرق وتوزيع المهام"
+   ],
+   [
+    "التخطيط الاستراتيجي",
+    "تحويل الأفكار إلى خطوات منظمة"
+   ],
+   [
+    "التواصل الفعال",
+    "مع الضيوف والإعلاميين والشركاء"
+   ],
+   [
+    "التفكير الإبداعي",
+    "حلول وأفكار تخدم كل تجربة"
+   ],
+   [
+    "الإقناع وبناء العلاقات",
+    "مع أصحاب المصلحة والجهات"
+   ],
+   [
+    "التحدث أمام الجمهور",
+    "تقديم الحفلات والمؤتمرات"
+   ],
+   [
+    "صناعة المحتوى والإنتاج الإعلامي",
+    "تصوير ومونتاج وتغطية"
+   ],
+   [
+    "الكتابة الإبداعية والمؤسسية",
+    "السيناريو والتقارير"
+   ]
+  ],
+  "tools": [
+   "كانفا",
+   "أدوبي إليستريتور",
+   "كاب كت",
+   "باوربوينت",
+   "وورد",
+   "إكسل",
+   "أدوات الذكاء الاصطناعي"
+  ],
+  "leadership": [
+   {
+    "img": "kau.png",
+    "title": "الحفل الإرشادي للطلبة المستجدين",
+    "tagline": "جامعة الملك عبدالعزيز · مركز الملك فيصل للمؤتمرات",
+    "meta": [
+     [
+      "الدور",
+      "تنسيق المتحدثين وإدارة فقرات الحفل"
+     ],
+     [
+      "المكان",
+      "مركز الملك فيصل للمؤتمرات"
+     ],
+     [
+      "الجهة",
+      "جامعة الملك عبدالعزيز"
+     ]
+    ],
+    "brief": "توليت التواصل مع الطلاب والطالبات المتحدثين ليشاركوا تجاربهم ورحلتهم الجامعية على المسرح أمام الطلبة المستجدين، ونسقت معهم المواعيد وأدرت البروفات، ثم تابعت سير الحفل لحظة بلحظة لضمان ظهور الفقرات بالترتيب وبأفضل صورة ممكنة.",
+    "resp": [
+     "التواصل مع الطلاب والطالبات المتحدثين",
+     "تنسيق مواعيد المتحدثين والبروفات",
+     "إدارة البروفات مع المتحدثين قبل الحفل",
+     "متابعة سير الفقرات بالترتيب أثناء الحفل",
+     "التأكد من جودة فقرات الحفل",
+     "متابعة جاهزية الإضاءة وهندسة الصوت"
+    ],
+    "res": null,
+    "flow": [
+     "التواصل مع المتحدثين",
+     "تنسيق المواعيد",
+     "البروفات",
+     "إدارة الفقرات يوم الحفل"
+    ],
+    "flow_label": null,
+    "resp_label": null,
+    "quote": "خلف كل فقرة تظهر على المسرح بصورة متقنة، تنسيق دقيق وبروفات وتواصل مستمر.",
+    "links": [
+     {
+      "label": "شاهد أعمال الحفل",
+      "url": "https://drive.google.com/drive/folders/11ipshqAcx_qJEDz3ACNDNPDoA5TFbwH8"
+     }
+    ]
+   },
+   {
+    "img": "kite.png",
+    "title": "مبادرة KITE",
+    "tagline": "التواصل · استقطاب السفراء · بناء المجتمع",
+    "meta": [
+     [
+      "الدور",
+      "التواصل واستقطاب السفراء"
+     ],
+     [
+      "أسلوب العمل",
+      "التواصل المباشر والمتابعة المستمرة"
+     ],
+     [
+      "الهدف",
+      "بناء قاعدة من المشاركين"
+     ]
+    ],
+    "brief": "توليت مسؤولية التواصل واستقطاب السفراء للمبادرة، والعمل على بناء قاعدة من المشاركين من خلال التواصل المباشر والمتابعة المستمرة.",
+    "resp": [
+     "إعداد خطة استقطاب السفراء",
+     "التواصل الشخصي مع المرشحين المحتملين",
+     "إدارة عمليات التواصل والمتابعة",
+     "تنظيم بيانات الاستقطاب وقواعد المعلومات"
+    ],
+    "res": [
+     "استقطاب <b>أكثر من ١٧ سفيرًا</b> من الذكور",
+     "استقطاب <b>أكثر من ٢١ سفيرة</b> من الإناث"
+    ],
+    "flow": null,
+    "flow_label": null,
+    "resp_label": null,
+    "quote": "بناء المجتمعات يبدأ بالتواصل، وصناعة العلاقات ذات القيمة، والقدرة على جمع الأشخاص المناسبين حول هدف مشترك.",
+    "links": [
+     {
+      "label": "شاهد أعمال المبادرة",
+      "url": "https://drive.google.com/drive/folders/1zKHEbLivRLyK2QPf3_fL05BYAT7ZsGJC"
+     }
+    ]
+   },
+   {
+    "img": "wjih.png",
+    "title": "تدشين مجمع وادي جدة للابتكار",
+    "tagline": "الشريك الإعلامي الرسمي · قيادة فريق التصوير",
+    "meta": [
+     [
+      "الدور",
+      "قائدة فريق التصوير"
+     ],
+     [
+      "حجم الفريق",
+      "أكثر من ١٠ مصورين"
+     ],
+     [
+      "الصفة",
+      "الشريك الإعلامي الرسمي لحفل التدشين"
+     ]
+    ],
+    "brief": "قدت فريقًا مكونًا من أكثر من ١٠ مصورين خلال حفل تدشين مجمع وادي جدة للابتكار. وبصفتنا الشريك الإعلامي الرسمي للحفل، شاركت في الاجتماعات التحضيرية مع الجهة المنظمة، ونسقت خطة التغطية الإعلامية، ثم وزعت المهام وقدت الفريق أثناء الحفل.",
+    "resp": [
+     "قيادة وتنسيق فريق التصوير",
+     "توزيع المهام والمسؤوليات على أعضاء الفريق",
+     "متابعة متطلبات التغطية الإعلامية",
+     "المشاركة في الاجتماعات التحضيرية مع الجهة المنظمة",
+     "تنسيق خطة التغطية الإعلامية بصفتنا الشريك الإعلامي الرسمي"
+    ],
+    "res": null,
+    "flow": [
+     "الاجتماعات التحضيرية",
+     "خطة التغطية",
+     "توزيع المهام",
+     "قيادة التغطية في الحفل"
+    ],
+    "flow_label": null,
+    "resp_label": null,
+    "quote": "قيادة الفريق الإبداعي تتطلب وضوح التوجيه، وتنظيم التنفيذ، والاتفاق على رؤية مشتركة للنتيجة النهائية.",
+    "links": [
+     {
+      "label": "شاهد فيديو التدشين",
+      "url": "https://x.com/wjihub/status/2018705217940766929"
+     },
+     {
+      "label": "شاهد أعمالي في التدشين",
+      "url": "https://drive.google.com/file/d/13Z7yu2ssacHJa-5UaDBP5VKmoi54gRTk/view"
+     }
+    ]
+   },
+   {
+    "img": "abaad.png",
+    "title": "معسكر ريادة الأعمال في الطباعة ثلاثية الأبعاد",
+    "tagline": "أبعاد هب · إدارة المعسكر · التسويق · التغطية الإعلامية",
+    "meta": [
+     [
+      "الدور",
+      "إدارة المعسكر، والتسويق، والتغطية الإعلامية"
+     ],
+     [
+      "المدة",
+      "ثلاثة أسابيع"
+     ],
+     [
+      "المشاركون",
+      "نحو ١٥ مشاركًا"
+     ],
+     [
+      "الجهة المنظمة",
+      "أبعاد هب"
+     ]
+    ],
+    "brief": "توليت إدارة معسكر ريادة الأعمال في الطباعة ثلاثية الأبعاد، والذي امتد لثلاثة أسابيع، وتابعت التجربة من مرحلة التسويق وإعداد المحتوى، وصولًا إلى التنفيذ والتغطية الإعلامية والمونتاج.",
+    "resp": [
+     "إدارة تجربة المعسكر بشكل عام",
+     "إعداد المحتوى التسويقي والترويجي",
+     "تنسيق التواصل والأنشطة المتعلقة بالمشروع",
+     "صناعة المحتوى المرئي",
+     "التصوير الفوتوغرافي وتصوير الفيديو",
+     "تنفيذ التغطية الإعلامية وتوثيق التجربة"
+    ],
+    "res": null,
+    "flow": [
+     "التسويق",
+     "إعداد المحتوى",
+     "التنفيذ",
+     "التغطية الإعلامية",
+     "المونتاج"
+    ],
+    "flow_label": null,
+    "resp_label": null,
+    "quote": "من التخطيط والترويج إلى التنفيذ والتغطية الإعلامية، إدارة تجربة متكاملة من البداية حتى النهاية.",
+    "links": [
+     {
+      "label": "شاهد فيديو المعسكر",
+      "url": "https://x.com/abaad_saudi/status/2090447435843645844"
+     },
+     {
+      "label": "شاهد أعمالي في المعسكر",
+      "url": "https://drive.google.com/drive/folders/1SvP_lldtqRcSiMWre2WldG-S7G051ZHQ"
+     }
+    ]
+   },
+   {
+    "img": "wsw.png",
+    "title": "أسبوع الفضاء العالمي",
+    "tagline": "العلاقات العامة · النزول الميداني · الشراكات والرعايات",
+    "meta": [
+     [
+      "الدور",
+      "العلاقات العامة والتواصل مع الشركاء"
+     ],
+     [
+      "أسلوب العمل",
+      "نزول ميداني وزيارة الشركات"
+     ],
+     [
+      "الهدف",
+      "عقد الشراكات والصفقات"
+     ]
+    ],
+    "brief": "شاركت في جهود العلاقات العامة لأسبوع الفضاء العالمي من خلال النزول الميداني وزيارة الشركات والجهات المحتملة، حيث كنا نعرض عليها باقات الشراكة والرعاية المتاحة، ونتفاوض معها، ونعقد الصفقات لدعم الحدث وتوسيع نطاق وصوله.",
+    "resp": [
+     "النزول الميداني وزيارة الشركات والجهات",
+     "عرض باقات الشراكة والرعاية",
+     "التفاوض مع الشركات والجهات المحتملة",
+     "عقد الصفقات وإتمام الشراكات",
+     "بناء العلاقات مع الشركاء",
+     "المساهمة في توسيع نطاق وصول الحدث"
+    ],
+    "res": null,
+    "flow": [
+     "زيارة الشركات",
+     "عرض الباقات",
+     "التفاوض",
+     "عقد الصفقات"
+    ],
+    "flow_label": "مراحل العمل",
+    "resp_label": null,
+    "quote": "ربط المبادرات بالمؤسسات من خلال التواصل الاستراتيجي وتطوير فرص الشراكة.",
+    "links": []
+   }
+  ],
+  "stage": [
+   {
+    "title": "الحفل الوطني السعودي",
+    "where": "جامعة الملك عبدالعزيز · مركز الملك فيصل للمؤتمرات",
+    "text": "تقديم الحفل الوطني السعودي في جامعة الملك عبدالعزيز بحضور أكثر من ١٥٠٠ شخص.",
+    "badge": "أكثر من ١٥٠٠ حاضر"
+   },
+   {
+    "title": "مسابقة الخطابة البيئية",
+    "where": "دولة الإمارات العربية المتحدة",
+    "text": "تمثيل جامعة الملك عبدالعزيز والمملكة العربية السعودية في مسابقة الخطابة البيئية، بمشاركة أكثر من ١٥ متنافسًا من جامعات ودول مختلفة، وتحقيق المركز الأول في موضوع مستحضرات التجميل وصناعة الملابس.",
+    "badge": "المركز الأول"
+   },
+   {
+    "title": "مؤتمر الاتصال الرقمي",
+    "where": "كلية الاتصال والإعلام · جامعة الملك عبدالعزيز",
+    "text": "تقديم مؤتمر الاتصال الرقمي، برعاية صاحب السمو الملكي الأمير سعود بن مشعل بن عبدالعزيز آل سعود، نائب أمير منطقة مكة المكرمة.",
+    "badge": ""
+   },
+   {
+    "title": "البرنامج الإرشادي للطلبة المستجدين",
+    "where": "كلية الاتصال والإعلام · جامعة الملك عبدالعزيز",
+    "text": "تقديم البرنامج الإرشادي للطلبة المستجدين في كلية الاتصال والإعلام لعامين متتاليين.",
+    "badge": "عامان متتاليان"
+   },
+   {
+    "title": "الحفل الختامي لروبوكون الهندسي",
+    "where": "جامعة الملك عبدالعزيز",
+    "text": "تقديم الحفل الختامي لمسابقة روبوكون الهندسية.",
+    "badge": ""
+   }
+  ],
+  "pr": [
+   {
+    "img": "cc.png",
+    "title": "رئيسة قسم العلاقات العامة",
+    "tagline": "مجتمع التواصل المؤسسي",
+    "meta": [
+     [
+      "الدور",
+      "رئيسة قسم العلاقات العامة"
+     ],
+     [
+      "الجهة",
+      "مجتمع التواصل المؤسسي"
+     ],
+     [
+      "الفئة المستهدفة",
+      "الإعلاميون والضيوف"
+     ]
+    ],
+    "brief": "قدت قسم العلاقات العامة في مجتمع التواصل المؤسسي، وكنت حلقة الوصل بين المجتمع والإعلاميين: أتواصل معهم، وأدعوهم إلى الاحتفالات والفعاليات، وأستقطبهم لتقديم البرامج، ثم أرحب بهم في الجلسات الحوارية وأحاورهم.",
+    "resp": [
+     "قيادة قسم العلاقات العامة",
+     "التواصل مع الإعلاميين وبناء العلاقات معهم",
+     "دعوة الإعلاميين إلى الاحتفالات والفعاليات",
+     "استقطاب الإعلاميين لتقديم البرامج",
+     "الترحيب بالضيوف في الجلسات الحوارية",
+     "محاورة الضيوف خلال الجلسات"
+    ],
+    "res": null,
+    "flow": [
+     "التواصل",
+     "الدعوة",
+     "الاستقطاب",
+     "الاستضافة",
+     "الحوار"
+    ],
+    "flow_label": "مسار العلاقة مع الضيف",
+    "resp_label": null,
+    "quote": "العلاقات العامة جسر يبدأ بدعوة صادقة، ويكتمل بحوار يليق بالضيف.",
+    "links": []
+   },
+   {
+    "img": "rsiff.png",
+    "title": "مهرجان البحر الأحمر السينمائي الدولي",
+    "tagline": "علاقات الضيوف وكبار الشخصيات",
+    "meta": [
+     [
+      "الدور",
+      "علاقات الضيوف وكبار الشخصيات"
+     ],
+     [
+      "نطاق المهمة",
+      "من مغادرة الفندق حتى انتهاء الزيارة"
+     ],
+     [
+      "الفئة",
+      "ضيوف كبار الشخصيات"
+     ]
+    ],
+    "brief": "توليت مسؤولية التواصل مع ضيوف كبار الشخصيات ومرافقتهم، بدءًا من مغادرتهم الفندق وحتى وصولهم إلى المهرجان، وتوجيههم ومساعدتهم خلال زيارتهم لموقع الفعالية.",
+    "resp": [
+     "التواصل المباشر مع ضيوف كبار الشخصيات",
+     "مرافقة الضيوف من الفندق إلى المهرجان",
+     "استقبال الضيوف عند وصولهم",
+     "توجيه الضيوف ومساعدتهم داخل موقع الفعالية"
+    ],
+    "res": null,
+    "flow": [
+     "مغادرة الفندق",
+     "المرافقة",
+     "الوصول إلى المهرجان",
+     "التوجيه داخل الموقع"
+    ],
+    "flow_label": "رحلة الضيف",
+    "resp_label": null,
+    "quote": "من مغادرة الفندق حتى الوصول إلى المهرجان، تجربة ضيافة تُدار بعناية في كل خطوة.",
+    "links": []
+   }
+  ],
+  "writing": [
+   {
+    "img": "mawadda.png",
+    "title": "سيناريو فيلم قصير عن قيمة الحوار الأسري",
+    "tagline": "مسابقة الغرس الثقافي · جمعية المودة · فيلم فائز",
+    "meta": [
+     [
+      "الدور",
+      "كاتبة السيناريو"
+     ],
+     [
+      "الموضوع",
+      "قيمة الحوار الأسري"
+     ],
+     [
+      "المسابقة",
+      "مسابقة الغرس الثقافي لجمعية المودة"
+     ],
+     [
+      "النطاق",
+      "على مستوى جامعة الملك عبدالعزيز"
+     ],
+     [
+      "النتيجة",
+      "فوز الفيلم"
+     ]
+    ],
+    "brief": "كتبت سيناريو فيلم قصير يتناول قيمة الحوار الأسري، شارك في مسابقة الغرس الثقافي لجمعية المودة على مستوى جامعة الملك عبدالعزيز، وفاز الفيلم في المسابقة.",
+    "resp": [
+     "كتابة سيناريو الفيلم القصير",
+     "معالجة قيمة الحوار الأسري دراميًا",
+     "بناء القصة والشخصيات والحوار"
+    ],
+    "res": null,
+    "flow": null,
+    "flow_label": null,
+    "resp_label": "دوري في العمل",
+    "quote": null,
+    "links": []
+   },
+   {
+    "img": "kau.png",
+    "title": "التقرير السنوي لعمادة شؤون الطلاب ٢٠٢٦",
+    "tagline": "جامعة الملك عبدالعزيز · الكتابة المؤسسية",
+    "meta": [
+     [
+      "الدور",
+      "كتابة وصياغة أقسام من التقرير"
+     ],
+     [
+      "الجهة",
+      "عمادة شؤون الطلاب"
+     ],
+     [
+      "نوع الكتابة",
+      "كتابة مؤسسية"
+     ]
+    ],
+    "brief": "شاركت في إعداد التقرير السنوي لعمادة شؤون الطلاب لعام ٢٠٢٦، وتوليت أقسامًا محددة منه: جمعت الإنجازات المتعلقة بها، ثم كتبتها وصغتها في التقرير.",
+    "resp": [
+     "تولي أقسام محددة من التقرير",
+     "جمع الإنجازات المتعلقة بكل قسم",
+     "كتابة محتوى الأقسام",
+     "صياغة الإنجازات بلغة مؤسسية واضحة"
+    ],
+    "res": null,
+    "flow": [
+     "جمع الإنجازات",
+     "الكتابة",
+     "الصياغة",
+     "الإدراج في التقرير"
+    ],
+    "flow_label": "مراحل العمل",
+    "resp_label": "دوري في العمل",
+    "quote": null,
+    "links": []
+   }
+  ],
+  "areas": [
+   [
+    "التصوير الفوتوغرافي",
+    "توثيق الفعاليات والتجارب بلقطات تنقل أجواءها"
+   ],
+   [
+    "تصوير الفيديو",
+    "تصوير المشاهد الميدانية والحفلات والأنشطة"
+   ],
+   [
+    "مونتاج وتحرير الفيديو",
+    "تحويل المادة المصورة إلى مقاطع مترابطة"
+   ],
+   [
+    "التغطية الإعلامية",
+    "متابعة الفعالية وتوثيقها من بدايتها حتى ختامها"
+   ],
+   [
+    "محتوى منصات التواصل",
+    "إعداد محتوى تسويقي وترويجي يناسب كل منصة"
+   ],
+   [
+    "السرد القصصي البصري",
+    "رواية التجربة بالصورة والفيديو بتسلسل واضح"
+   ],
+   [
+    "تخطيط المحتوى وإعداده",
+    "تحديد الرسائل والمواد المطلوبة قبل التنفيذ"
+   ],
+   [
+    "الأدوات",
+    "كانفا، أدوبي إليستريتور، كاب كت، باوربوينت، وورد، إكسل"
+   ]
+  ],
+  "mediaFlow": [
+   "التخطيط وخطة التغطية",
+   "التصوير الفوتوغرافي والفيديو",
+   "المونتاج والسرد البصري",
+   "النشر على منصات التواصل"
+  ],
+  "certs": [
+   [
+    "تكريم رئيس الجامعة ٣ مرات",
+    "جامعة الملك عبدالعزيز · عمادة شؤون الطلاب",
+    "تكرمت من رئيس جامعة الملك عبدالعزيز ثلاث مرات على تميزي وحضوري في برامج وأنشطة عمادة شؤون الطلاب."
+   ],
+   [
+    "شهادة أخصائي إعلامي",
+    "الهيئة العامة لتنظيم الإعلام",
+    "حاصلة على شهادة أخصائي إعلامي معتمدة من الهيئة العامة لتنظيم الإعلام."
+   ],
+   [
+    "أكثر من ٨٥٠ ساعة تطوعية",
+    "منصة العمل التطوعي",
+    "حاصلة على شهادة من منصة العمل التطوعي بأكثر من ٨٥٠ ساعة تطوعية."
+   ]
+  ],
+  "closing": [
+   "شكرًا لوقتكم",
+   "أتطلع إلى فرص التوظيف والتدريب في الإعلام الرقمي، والعلاقات العامة، وإدارة المشاريع والفعاليات."
+  ],
+  "pdf": "ملف-أعمال-فرح-جوهر.pdf"
+ },
+ "en": {
+  "name": "Farah Jowhar",
+  "kicker": "Professional Portfolio",
+  "star": "College Star, College of Communication and Media, King Abdulaziz University · Academic Year 1448 AH",
+  "domains": [
+   "Digital Media",
+   "Project & Event Leadership",
+   "Public Relations",
+   "Public Speaking & Hosting",
+   "Screenwriting & Content",
+   "Media Production",
+   "Marketing",
+   "Photography"
+  ],
+  "edu": {
+   "degree": "B.A. in Digital Media",
+   "school": "King Abdulaziz University · College of Communication and Media",
+   "gpaL": "GPA",
+   "gpa": "4.87 / 5",
+   "gradL": "Expected graduation",
+   "grad": "2027"
+  },
+  "about": [
+   [
+    "I am Farah Jowhar",
+    "A Digital Media student with diverse experience in project management, leadership, communication, content creation, media production and public speaking. I enjoy working where strategic planning, effective communication, creative thinking and execution come together."
+   ],
+   [
+    "How I Work",
+    "I believe in responsibility, commitment, creativity and the ability to turn ideas into tangible impact. To me, effective leadership is built on transferable skills such as communication, planning and taking ownership."
+   ]
+  ],
+  "journey": "All experiences in this portfolio took place during my university journey at King Abdulaziz University",
+  "strengths": [
+   [
+    "Leadership & Team Coordination",
+    "Leading teams and delegating tasks"
+   ],
+   [
+    "Strategic Planning",
+    "Turning ideas into organized steps"
+   ],
+   [
+    "Effective Communication",
+    "With guests, media and partners"
+   ],
+   [
+    "Creative Thinking",
+    "Ideas tailored to every experience"
+   ],
+   [
+    "Persuasion & Relationship Building",
+    "With stakeholders and organizations"
+   ],
+   [
+    "Public Speaking",
+    "Hosting ceremonies and conferences"
+   ],
+   [
+    "Content Creation & Media Production",
+    "Photography, editing and coverage"
+   ],
+   [
+    "Creative & Institutional Writing",
+    "Screenwriting and reports"
+   ]
+  ],
+  "tools": [
+   "Canva",
+   "Adobe Illustrator",
+   "CapCut",
+   "PowerPoint",
+   "Word",
+   "Excel",
+   "AI creative tools"
+  ],
+  "leadership": [
+   {
+    "img": "kau.png",
+    "title": "New Students Orientation Ceremony",
+    "tagline": "King Abdulaziz University · King Faisal Conference Center",
+    "meta": [
+     [
+      "Role",
+      "Speaker coordination & program management"
+     ],
+     [
+      "Venue",
+      "King Faisal Conference Center"
+     ],
+     [
+      "Organization",
+      "King Abdulaziz University"
+     ]
+    ],
+    "brief": "I reached out to male and female students to share their experiences and university journeys on stage in front of the new students. I coordinated their schedules, ran the rehearsals, and followed the ceremony moment by moment to make sure every segment ran in order and at its best.",
+    "resp": [
+     "Reaching out to student speakers",
+     "Coordinating speaker schedules and rehearsals",
+     "Running rehearsals with speakers before the ceremony",
+     "Keeping segments on track during the ceremony",
+     "Ensuring the quality of the ceremony program",
+     "Monitoring lighting and sound engineering"
+    ],
+    "res": null,
+    "flow": [
+     "Speaker outreach",
+     "Scheduling",
+     "Rehearsals",
+     "Running the program on the day"
+    ],
+    "flow_label": null,
+    "resp_label": null,
+    "quote": "Behind every polished moment on stage is careful coordination, rehearsal and constant communication.",
+    "links": [
+     {
+      "label": "See the ceremony work",
+      "url": "https://drive.google.com/drive/folders/11ipshqAcx_qJEDz3ACNDNPDoA5TFbwH8"
+     }
+    ]
+   },
+   {
+    "img": "kite.png",
+    "title": "KITE Initiative",
+    "tagline": "KAU Impact & Talent for Excellence · Ambassador Recruitment",
+    "meta": [
+     [
+      "Role",
+      "Communication & ambassador recruitment"
+     ],
+     [
+      "Approach",
+      "Direct outreach and continuous follow-up"
+     ],
+     [
+      "Goal",
+      "Building a base of participants"
+     ]
+    ],
+    "brief": "I was responsible for communication and recruiting ambassadors for the initiative, building a base of participants through direct outreach and continuous follow-up.",
+    "resp": [
+     "Developing the ambassador recruitment plan",
+     "Personal outreach to potential candidates",
+     "Managing communication and follow-up",
+     "Organizing recruitment data and databases"
+    ],
+    "res": [
+     "Recruited <b>17+ male ambassadors</b>",
+     "Recruited <b>21+ female ambassadors</b>"
+    ],
+    "flow": null,
+    "flow_label": null,
+    "resp_label": null,
+    "quote": "Building communities starts with communication, meaningful relationships, and bringing the right people together around a shared goal.",
+    "links": [
+     {
+      "label": "See the initiative work",
+      "url": "https://drive.google.com/drive/folders/1zKHEbLivRLyK2QPf3_fL05BYAT7ZsGJC"
+     }
+    ]
+   },
+   {
+    "img": "wjih.png",
+    "title": "Wadi Jeddah Innovation Hub Launch",
+    "tagline": "Official Media Partner · Photography Team Lead",
+    "meta": [
+     [
+      "Role",
+      "Photography Team Leader"
+     ],
+     [
+      "Team size",
+      "10+ photographers"
+     ],
+     [
+      "Capacity",
+      "Official media partner of the launch ceremony"
+     ]
+    ],
+    "brief": "I led a team of more than 10 photographers at the launch ceremony of Wadi Jeddah Innovation Hub. As the official media partner, I took part in preparatory meetings with the organizers, coordinated the media coverage plan, then delegated tasks and led the team during the ceremony.",
+    "resp": [
+     "Leading and coordinating the photography team",
+     "Assigning tasks and responsibilities to team members",
+     "Following up on media coverage requirements",
+     "Attending preparatory meetings with the organizers",
+     "Coordinating the coverage plan as the official media partner"
+    ],
+    "res": null,
+    "flow": [
+     "Preparatory meetings",
+     "Coverage plan",
+     "Task delegation",
+     "Leading coverage on the day"
+    ],
+    "flow_label": null,
+    "resp_label": null,
+    "quote": "Leading a creative team requires clear direction, organized execution, and a shared vision of the final result.",
+    "links": [
+     {
+      "label": "Watch the launch video",
+      "url": "https://x.com/wjihub/status/2018705217940766929"
+     },
+     {
+      "label": "See my work from the launch",
+      "url": "https://drive.google.com/file/d/13Z7yu2ssacHJa-5UaDBP5VKmoi54gRTk/view"
+     }
+    ]
+   },
+   {
+    "img": "abaad.png",
+    "title": "3D Printing Entrepreneurship Camp",
+    "tagline": "Abaad Hub · Camp Management, Marketing & Media Coverage",
+    "meta": [
+     [
+      "Role",
+      "Camp management, marketing & media coverage"
+     ],
+     [
+      "Duration",
+      "3 weeks"
+     ],
+     [
+      "Participants",
+      "~15 participants"
+     ],
+     [
+      "Organizer",
+      "Abaad Hub"
+     ]
+    ],
+    "brief": "I managed the 3D Printing Entrepreneurship Camp over three weeks, following the experience from marketing and content preparation through execution, media coverage and video editing.",
+    "resp": [
+     "Managing the overall camp experience",
+     "Preparing marketing and promotional content",
+     "Coordinating communication and project activities",
+     "Creating visual content",
+     "Photography and videography",
+     "Executing media coverage and documentation"
+    ],
+    "res": null,
+    "flow": [
+     "Marketing",
+     "Content preparation",
+     "Execution",
+     "Media coverage",
+     "Video editing"
+    ],
+    "flow_label": null,
+    "resp_label": null,
+    "quote": "From planning and promotion to execution and media coverage: managing an end-to-end experience.",
+    "links": [
+     {
+      "label": "Watch the camp video",
+      "url": "https://x.com/abaad_saudi/status/2090447435843645844"
+     },
+     {
+      "label": "See my work from the camp",
+      "url": "https://drive.google.com/drive/folders/1SvP_lldtqRcSiMWre2WldG-S7G051ZHQ"
+     }
+    ]
+   },
+   {
+    "img": "wsw.png",
+    "title": "World Space Week",
+    "tagline": "Public Relations · Field Visits · Partnerships & Sponsorships",
+    "meta": [
+     [
+      "Role",
+      "Public relations & partner communication"
+     ],
+     [
+      "Approach",
+      "Field visits to companies"
+     ],
+     [
+      "Goal",
+      "Closing partnerships and deals"
+     ]
+    ],
+    "brief": "I contributed to World Space Week's public relations through field visits to companies and potential partners, where we presented our partnership and sponsorship packages, negotiated with them, and closed deals to support the event and expand its reach.",
+    "resp": [
+     "Field visits to companies and organizations",
+     "Presenting partnership and sponsorship packages",
+     "Negotiating with potential partners",
+     "Closing deals and finalizing partnerships",
+     "Building relationships with partners",
+     "Helping expand the event's reach"
+    ],
+    "res": null,
+    "flow": [
+     "Company visits",
+     "Package presentation",
+     "Negotiation",
+     "Closing deals"
+    ],
+    "flow_label": "Process",
+    "resp_label": null,
+    "quote": "Connecting initiatives with organizations through strategic communication and partnership development.",
+    "links": []
+   }
+  ],
+  "stage": [
+   {
+    "title": "Saudi National Day Ceremony",
+    "where": "King Abdulaziz University · King Faisal Conference Center",
+    "text": "Hosted the Saudi National Day ceremony at King Abdulaziz University, attended by more than 1,500 people.",
+    "badge": "1,500+ attendees"
+   },
+   {
+    "title": "Environmental Public Speaking Competition",
+    "where": "United Arab Emirates",
+    "text": "Represented King Abdulaziz University and the Kingdom of Saudi Arabia among 15+ competitors from different universities and countries, winning first place on the topic of cosmetics and the clothing industry.",
+    "badge": "1st Place"
+   },
+   {
+    "title": "Digital Communication Conference",
+    "where": "College of Communication and Media · KAU",
+    "text": "Hosted the Digital Communication Conference, held under the patronage of HRH Prince Saud bin Mishaal bin Abdulaziz Al Saud, Deputy Governor of Makkah Region.",
+    "badge": ""
+   },
+   {
+    "title": "New Students Orientation Program",
+    "where": "College of Communication and Media · KAU",
+    "text": "Hosted the orientation program for new students at the College of Communication and Media for two consecutive years.",
+    "badge": "2 consecutive years"
+   },
+   {
+    "title": "Robocon Engineering Closing Ceremony",
+    "where": "King Abdulaziz University",
+    "text": "Hosted the closing ceremony of the Robocon engineering competition.",
+    "badge": ""
+   }
+  ],
+  "pr": [
+   {
+    "img": "cc.png",
+    "title": "Head of Public Relations",
+    "tagline": "Corporate Communication Community",
+    "meta": [
+     [
+      "Role",
+      "Head of Public Relations"
+     ],
+     [
+      "Organization",
+      "Corporate Communication Community"
+     ],
+     [
+      "Audience",
+      "Media professionals and guests"
+     ]
+    ],
+    "brief": "I led the Public Relations department of the Corporate Communication Community, acting as the link between the community and media professionals: reaching out to them, inviting them to ceremonies and events, recruiting them to host programs, then welcoming and interviewing them in panel sessions.",
+    "resp": [
+     "Leading the Public Relations department",
+     "Building relationships with media professionals",
+     "Inviting media figures to ceremonies and events",
+     "Recruiting media figures to host programs",
+     "Welcoming guests at panel sessions",
+     "Interviewing guests during sessions"
+    ],
+    "res": null,
+    "flow": [
+     "Outreach",
+     "Invitation",
+     "Recruitment",
+     "Hosting",
+     "Dialogue"
+    ],
+    "flow_label": "Guest relationship journey",
+    "resp_label": null,
+    "quote": "Public relations is a bridge that starts with a sincere invitation and ends with a conversation worthy of the guest.",
+    "links": []
+   },
+   {
+    "img": "rsiff.png",
+    "title": "Red Sea International Film Festival",
+    "tagline": "VIP Guest Relations",
+    "meta": [
+     [
+      "Role",
+      "VIP Guest Relations"
+     ],
+     [
+      "Scope",
+      "From hotel departure to the end of the visit"
+     ],
+     [
+      "Guests",
+      "VIP guests"
+     ]
+    ],
+    "brief": "I was responsible for communicating with and accompanying VIP guests, from leaving their hotel until arriving at the festival, then guiding and assisting them throughout their visit to the venue.",
+    "resp": [
+     "Direct communication with VIP guests",
+     "Accompanying guests from the hotel to the festival",
+     "Welcoming guests upon arrival",
+     "Guiding and assisting guests within the venue"
+    ],
+    "res": null,
+    "flow": [
+     "Hotel departure",
+     "Escort",
+     "Festival arrival",
+     "On-site guidance"
+    ],
+    "flow_label": "Guest journey",
+    "resp_label": null,
+    "quote": "From the hotel to the festival: a hospitality experience managed with care at every step.",
+    "links": []
+   }
+  ],
+  "writing": [
+   {
+    "img": "mawadda.png",
+    "title": "Award-Winning Short Film Screenplay",
+    "tagline": "Al-Ghars Cultural Competition · Al Mawaddah Society",
+    "meta": [
+     [
+      "Role",
+      "Screenwriter"
+     ],
+     [
+      "Theme",
+      "The value of family dialogue"
+     ],
+     [
+      "Competition",
+      "Al-Ghars Cultural Competition, KAU level"
+     ]
+    ],
+    "brief": "I wrote the screenplay for a short film about the value of family dialogue. The film competed in Al Mawaddah Society's Al-Ghars Cultural Competition at King Abdulaziz University level, and won.",
+    "resp": [
+     "Writing the short film screenplay",
+     "Dramatizing the value of family dialogue",
+     "Developing the story, characters and dialogue"
+    ],
+    "res": null,
+    "flow": null,
+    "flow_label": null,
+    "resp_label": null,
+    "quote": null,
+    "links": []
+   },
+   {
+    "img": "kau.png",
+    "title": "Deanship of Student Affairs Annual Report 2026",
+    "tagline": "King Abdulaziz University · Institutional Writing",
+    "meta": [
+     [
+      "Role",
+      "Writing and editing report sections"
+     ],
+     [
+      "Organization",
+      "Deanship of Student Affairs"
+     ],
+     [
+      "Type",
+      "Institutional writing"
+     ]
+    ],
+    "brief": "I contributed to the 2026 annual report of the Deanship of Student Affairs, taking ownership of specific sections: gathering the related achievements, then writing and editing them for the report.",
+    "resp": [
+     "Owning specific sections of the report",
+     "Gathering achievements for each section",
+     "Writing section content",
+     "Editing achievements in clear institutional language"
+    ],
+    "res": null,
+    "flow": null,
+    "flow_label": null,
+    "resp_label": null,
+    "quote": null,
+    "links": []
+   }
+  ],
+  "areas": [
+   [
+    "Photography",
+    "Documenting events with shots that capture their atmosphere"
+   ],
+   [
+    "Videography",
+    "Filming field scenes, ceremonies and activities"
+   ],
+   [
+    "Video Editing",
+    "Turning raw footage into cohesive stories"
+   ],
+   [
+    "Event Media Coverage",
+    "Covering events from start to finish"
+   ],
+   [
+    "Social Media Content",
+    "Marketing and promotional content for each platform"
+   ],
+   [
+    "Visual Storytelling",
+    "Telling the story through photo and video"
+   ],
+   [
+    "Content Planning",
+    "Defining messages and materials before execution"
+   ],
+   [
+    "Tools",
+    "Canva, Adobe Illustrator, CapCut, PowerPoint, Word, Excel"
+   ]
+  ],
+  "mediaFlow": [
+   "Planning & coverage plan",
+   "Photography & videography",
+   "Editing & visual storytelling",
+   "Publishing on social media"
+  ],
+  "certs": [
+   [
+    "Honored 3 Times by the University President",
+    "King Abdulaziz University · Deanship of Student Affairs",
+    "Honored three times by the President of King Abdulaziz University for excellence and active participation in Deanship of Student Affairs programs and activities."
+   ],
+   [
+    "Media Specialist Certificate",
+    "General Authority for Media Regulation",
+    "Certified Media Specialist, accredited by the General Authority for Media Regulation."
+   ],
+   [
+    "850+ Volunteer Hours",
+    "National Volunteering Platform",
+    "Certified by the National Volunteering Platform for more than 850 volunteer hours."
+   ]
+  ],
+  "closing": [
+   "Thank you for your time",
+   "I am looking for employment and internship opportunities in digital media, public relations, and project and event management."
+  ],
+  "pdf": "Farah-Jowhar-Portfolio.pdf"
+ },
+ "contact": [
+  [
+   "email",
+   "farahyahyahadi@gmail.com",
+   "mailto:farahyahyahadi@gmail.com"
+  ],
+  [
+   "whatsapp",
+   "+966 58 361 1270",
+   "https://wa.me/966583611270"
+  ],
+  [
+   "links",
+   "linktr.ee/farahyahyahadi",
+   "https://linktr.ee/farahyahyahadi"
+  ]
+ ]
+}

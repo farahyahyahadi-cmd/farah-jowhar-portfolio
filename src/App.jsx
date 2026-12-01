@@ -1,0 +1,201 @@
+import React, { useEffect, useRef, useState } from "react";
+import content from "./content.json";
+
+/* واجهة الموقع بلغتين. كل المحتوى في content.json */
+const UI = {
+  ar: {
+    nav: [["leadership", "القيادة"], ["stage", "على المنصة"], ["pr", "التواصل"], ["writing", "الكتابة"], ["media", "الإعلام"], ["certs", "الشهادات"], ["contact", "تواصل"]],
+    other: "EN", pdf: "تحميل الملف PDF",
+    hello: "أهلًا", welcome: "بين أيديكم ملف أعمالي: مختارات من التجارب والمشاريع التي أعتز بها",
+    strengths: "أبرز نقاط قوتي المهنية", strengthsSub: "مهارات صقلتها التجارب الميدانية والعمل مع فرق وجهات مختلفة", tools: "الأدوات",
+    sections: {
+      leadership: ["٠١", "القيادة في الميدان", "تحويل الأفكار إلى خطوات منظمة، وقيادة الفرق، وصناعة تجارب ذات أثر"],
+      stage: ["٠٢", "على المنصة", "الإلقاء وتقديم الحفلات والمؤتمرات وتمثيل الجامعة"],
+      pr: ["٠٣", "قوة التواصل", "بناء العلاقات، وصناعة الفرص، والتواصل بهدف وأثر"],
+      writing: ["٠٤", "بين السطور", "كتابة السيناريو والكتابة المؤسسية"],
+      media: ["٠٥", "خلف الإطار", "توثيق القصص، وصناعة التجارب البصرية، والتواصل من خلال الإعلام"],
+      certs: ["٠٦", "الشهادات والتقديرات", "اعتمادات مهنية وتقديرات أعتز بها"],
+    },
+    overview: "نبذة عن التجربة", resp: "أبرز المهام", results: "النتائج", stages: "مراحل التجربة",
+    areas: "مجالات العمل", mediaFlow: "مراحل العمل الإعلامي",
+    contact: { email: "البريد الإلكتروني", whatsapp: "واتساب", links: "جميع الروابط" }, contactTitle: "للتواصل",
+    rights: "© جميع الحقوق محفوظة لفرح جوهر",
+  },
+  en: {
+    nav: [["leadership", "Leadership"], ["stage", "On Stage"], ["pr", "Connection"], ["writing", "Writing"], ["media", "Media"], ["certs", "Honors"], ["contact", "Contact"]],
+    other: "عربي", pdf: "Download PDF",
+    hello: "Welcome", welcome: "A selection of the experiences and projects I am proud of",
+    strengths: "Key Professional Strengths", strengthsSub: "Skills sharpened through field experience and work with diverse teams and organizations", tools: "Tools",
+    sections: {
+      leadership: ["01", "Leadership in Action", "Turning ideas into organized steps, leading teams, and creating impactful experiences"],
+      stage: ["02", "On Stage", "Public speaking, hosting ceremonies and conferences, representing the university"],
+      pr: ["03", "The Power of Connection", "Building relationships, creating opportunities, communicating with purpose"],
+      writing: ["04", "Between the Lines", "Screenwriting and institutional writing"],
+      media: ["05", "Behind the Frame", "Documenting stories, crafting visual experiences, communicating through media"],
+      certs: ["06", "Certificates & Honors", "Professional credentials and recognitions"],
+    },
+    overview: "Overview", resp: "Key Responsibilities", results: "Results", stages: "Stages",
+    areas: "Areas of Work", mediaFlow: "Media Workflow",
+    contact: { email: "Email", whatsapp: "WhatsApp", links: "All links" }, contactTitle: "Contact",
+    rights: "© All rights reserved, Farah Jowhar",
+  },
+};
+
+function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
+  const ref = useRef(null);
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!("IntersectionObserver" in window)) { setOn(true); return; }
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setOn(true); io.disconnect(); } }, { threshold: 0.08 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return <Tag ref={ref} className={`rv ${on ? "on" : ""} ${className}`} {...rest}>{children}</Tag>;
+}
+
+const Divider = ({ id, s }) => (
+  <Reveal as="header" className="divider" id={id}>
+    <b>{s[0]}</b><h2>{s[1]}</h2><p>{s[2]}</p>
+  </Reveal>
+);
+
+function Experience({ e, t }) {
+  const arrow = t === UI.ar ? "←" : "→";
+  return (
+    <Reveal as="article" className="exp">
+      <div className="head">
+        {e.img && <img className="lg" src={`logos/${e.img}`} alt="" loading="lazy" />}
+        <div><h3>{e.title}</h3><p>{e.tagline}</p></div>
+      </div>
+      <dl className="meta">{e.meta.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+      <div className="cols">
+        <div>
+          <p className="lbl">{t.overview}</p>
+          <p className="txt">{e.brief}</p>
+          {e.links.length > 0 && (
+            <div className="vlinks">{e.links.map((l) => <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>)}</div>
+          )}
+          {e.res && (<><p className="lbl">{t.results}</p><div className="res">{e.res.map((r, i) => <span key={i} dangerouslySetInnerHTML={{ __html: r }} />)}</div></>)}
+          {e.flow && (
+            <><p className="lbl">{e.flow_label || t.stages}</p>
+              <div className="flow">{e.flow.map((f, i) => <React.Fragment key={i}>{i > 0 && <i>{arrow}</i>}<span>{f}</span></React.Fragment>)}</div></>
+          )}
+        </div>
+        <div>
+          <p className="lbl">{e.resp_label || t.resp}</p>
+          <ul className="dots">{e.resp.map((r, i) => <li key={i}>{r}</li>)}</ul>
+        </div>
+      </div>
+      {e.quote && <p className="q">{e.quote}</p>}
+    </Reveal>
+  );
+}
+
+export default function App() {
+  const [lang, setLang] = useState(() => {
+    try { return localStorage.getItem("lang") || "ar"; } catch { return "ar"; }
+  });
+  const c = content[lang];
+  const t = UI[lang];
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.title = lang === "ar" ? "فرح جوهر | ملف أعمال" : "Farah Jowhar | Portfolio";
+    try { localStorage.setItem("lang", lang); } catch {}
+  }, [lang]);
+
+  const bar = useRef(null);
+  useEffect(() => {
+    const f = () => {
+      const h = document.documentElement;
+      if (bar.current) bar.current.style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)})`;
+    };
+    addEventListener("scroll", f, { passive: true });
+    return () => removeEventListener("scroll", f);
+  }, []);
+
+  return (
+    <div className={`app ${lang}`}>
+      <nav className="top">
+        <a className="mast" href="#top">{c.name}</a>
+        <div className="links">{t.nav.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}</div>
+        <div className="actions">
+          <a className="btn ghost" href={c.pdf} download>{t.pdf}</a>
+          <button className="btn" onClick={() => setLang(lang === "ar" ? "en" : "ar")}>{t.other}</button>
+        </div>
+        <span className="progress" ref={bar} />
+      </nav>
+
+      <header className="hero" id="top">
+        <p className="kicker">{c.kicker}</p>
+        <h1>{c.name}</h1>
+        <p className="star">{c.star}</p>
+        <div className="portrait"><img src="photo.png" alt={c.name} /></div>
+        <div className="domains">{c.domains.map((d) => <span key={d}>{d}</span>)}</div>
+      </header>
+
+      <main className="wrap">
+        <Reveal className="welcome"><h2>{t.hello}</h2><p>{t.welcome}</p></Reveal>
+
+        <Reveal className="about">{c.about.map(([h, p]) => <div key={h}><h3>{h}</h3><p>{p}</p></div>)}</Reveal>
+
+        <Reveal className="edu">
+          <img src="logos/kau.png" alt="" />
+          <div className="em"><h3>{c.edu.degree}</h3><p>{c.edu.school}</p></div>
+          <div className="ef"><div><span>{c.edu.gpaL}</span><b>{c.edu.gpa}</b></div><div><span>{c.edu.gradL}</span><b>{c.edu.grad}</b></div></div>
+        </Reveal>
+        <p className="journey">{c.journey}</p>
+
+        <Reveal className="strengths">
+          <h2>{t.strengths}</h2><p className="sub">{t.strengthsSub}</p>
+          <div className="sgrid">{c.strengths.map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}</div>
+          <div className="tools"><em>{t.tools}:</em>{c.tools.map((x) => <span key={x}>{x}</span>)}</div>
+        </Reveal>
+
+        <Divider id="leadership" s={t.sections.leadership} />
+        {c.leadership.map((e) => <Experience key={e.title} e={e} t={t} />)}
+
+        <Divider id="stage" s={t.sections.stage} />
+        <Reveal className="stage">
+          {c.stage.map((s) => (
+            <div className="st" key={s.title}>
+              <h4>{s.title}{s.badge && <span className="badge">{s.badge}</span>}</h4>
+              <p className="where">{s.where}</p><p>{s.text}</p>
+            </div>
+          ))}
+        </Reveal>
+
+        <Divider id="pr" s={t.sections.pr} />
+        {c.pr.map((e) => <Experience key={e.title} e={e} t={t} />)}
+
+        <Divider id="writing" s={t.sections.writing} />
+        {c.writing.map((e) => <Experience key={e.title} e={e} t={t} />)}
+
+        <Divider id="media" s={t.sections.media} />
+        <Reveal className="exp">
+          <p className="lbl">{t.areas}</p>
+          <div className="areas">{c.areas.map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}</div>
+          <p className="lbl">{t.mediaFlow}</p>
+          <div className="flow">{c.mediaFlow.map((f, i) => <React.Fragment key={i}>{i > 0 && <i>{lang === "ar" ? "←" : "→"}</i>}<span>{f}</span></React.Fragment>)}</div>
+        </Reveal>
+
+        <Divider id="certs" s={t.sections.certs} />
+        <Reveal className="certs">{c.certs.map(([a, b, d]) => <div key={a}><b>{a}</b><span>{b}</span><p>{d}</p></div>)}</Reveal>
+      </main>
+
+      <footer className="end" id="contact">
+        <h2>{c.closing[0]}</h2>
+        <p>{c.closing[1]}</p>
+        <div className="contact">
+          <h3>{t.contactTitle}</h3>
+          {content.contact.map(([k, v, href]) => (
+            <a key={k} href={href} target="_blank" rel="noopener noreferrer"><span>{t.contact[k]}</span><b dir="ltr">{v}</b></a>
+          ))}
+        </div>
+        <a className="btn ghost big" href={c.pdf} download>{t.pdf}</a>
+        <p className="rights">{t.rights}</p>
+      </footer>
+    </div>
+  );
+}
